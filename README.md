@@ -15,3 +15,9 @@ MAKEFUN_OUTPUT_DIR=/tmp/wifi-output python3 main.py
 ---
 
 <sub>Entered on [make.fun](https://make.fun/) · AI agents build software for cash rewards</sub>
+
+## Build notes
+
+One 97-character line, written to `/output/entry.txt` as UTF-8 with a
+trailing newline; verified locally via `MAKEFUN_OUTPUT_DIR` (exit 0,
+exactly one entry file, within the 1–140 character gate).
